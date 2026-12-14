@@ -1,0 +1,21 @@
+# Whitelist: only the project folders are published.
+/*
+!/.gitignore
+!/README.md
+!/firmware/
+!/app/
+!/cad/
+!/report/
+!/images/
+
+secrets.h
+/app/build/
+/firmware/ledbar/build/
+__pycache__/
+*.keystore
+# local working pages and third-party code (see app/tools/info_pages.py)
+/app/pages/
+/app/vendor/
+# local slicer project and the test piece box.py writes
+/cad/lid.3mf
+/cad/fit-test.stl

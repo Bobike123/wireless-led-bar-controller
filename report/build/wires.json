@@ -1,0 +1,178 @@
+[
+ {
+  "id": "W01",
+  "cable": 12,
+  "colour": "green",
+  "a": "hole 12",
+  "b": "CH1 COM",
+  "kind": "wide 2.0 mm copper (3.0 mm OD)",
+  "route": 19,
+  "cut": 54,
+  "height": 15
+ },
+ {
+  "id": "W02",
+  "cable": 9,
+  "colour": "violet",
+  "a": "hole 9",
+  "b": "CH1 NO",
+  "kind": "wide 2.0 mm copper (3.0 mm OD)",
+  "route": 43,
+  "cut": 78,
+  "height": 25
+ },
+ {
+  "id": "W03",
+  "cable": 6,
+  "colour": "white",
+  "a": "hole 6",
+  "b": "CH3 NC",
+  "kind": "wide 2.0 mm copper (3.0 mm OD)",
+  "route": 21,
+  "cut": 56,
+  "height": 17
+ },
+ {
+  "id": "W04",
+  "cable": 7,
+  "colour": "amber",
+  "a": "hole 7",
+  "b": "CH3 NO",
+  "kind": "wide 2.0 mm copper (3.0 mm OD)",
+  "route": 26,
+  "cut": 61,
+  "height": 19
+ },
+ {
+  "id": "W05",
+  "cable": 0,
+  "colour": "pink",
+  "a": "CH2 NO",
+  "b": "CH3 COM",
+  "kind": "wide 2.0 mm copper (3.0 mm OD)",
+  "route": 35,
+  "cut": 70,
+  "height": 21
+ },
+ {
+  "id": "W06",
+  "cable": 0,
+  "colour": "pink",
+  "a": "N21",
+  "b": "CH2 COM",
+  "kind": "wide 2.0 mm copper (3.0 mm OD)",
+  "route": 168,
+  "cut": 203,
+  "height": 22
+ },
+ {
+  "id": "W07",
+  "cable": 10,
+  "colour": "pink",
+  "a": "hole 10",
+  "b": "S1 tab a",
+  "kind": "wide 2.0 mm copper (3.0 mm OD)",
+  "route": 40,
+  "cut": 75,
+  "height": 20
+ },
+ {
+  "id": "W08",
+  "cable": 0,
+  "colour": "pink",
+  "a": "S1 tab b",
+  "b": "N20",
+  "kind": "wide 2.0 mm copper (3.0 mm OD)",
+  "route": 79,
+  "cut": 114,
+  "height": 17
+ },
+ {
+  "id": "W09",
+  "cable": 11,
+  "colour": "black",
+  "a": "hole 11",
+  "b": "U19",
+  "kind": "wide 2.0 mm copper (3.0 mm OD)",
+  "route": 101,
+  "cut": 136,
+  "height": 12
+ },
+ {
+  "id": "W10",
+  "cable": 0,
+  "colour": "orange",
+  "a": "DC+",
+  "b": "V44",
+  "kind": "jumper wire",
+  "route": 29,
+  "cut": 64,
+  "height": 18
+ },
+ {
+  "id": "W11",
+  "cable": 0,
+  "colour": "black",
+  "a": "DC-",
+  "b": "U41",
+  "kind": "jumper wire",
+  "route": 26,
+  "cut": 61,
+  "height": 16
+ },
+ {
+  "id": "W12",
+  "cable": 0,
+  "colour": "green",
+  "a": "IN1",
+  "b": "R42",
+  "kind": "jumper wire",
+  "route": 40,
+  "cut": 75,
+  "height": 15
+ },
+ {
+  "id": "W13",
+  "cable": 0,
+  "colour": "green",
+  "a": "IN2",
+  "b": "S41",
+  "kind": "jumper wire",
+  "route": 41,
+  "cut": 76,
+  "height": 17
+ },
+ {
+  "id": "W14",
+  "cable": 0,
+  "colour": "cyan",
+  "a": "IN3",
+  "b": "V52",
+  "kind": "jumper wire",
+  "route": 74,
+  "cut": 109,
+  "height": 21
+ },
+ {
+  "id": "W15",
+  "cable": 0,
+  "colour": "violet",
+  "a": "L52",
+  "b": "LED a",
+  "kind": "jumper wire",
+  "route": 22,
+  "cut": 57,
+  "height": 20
+ },
+ {
+  "id": "W16",
+  "cable": 0,
+  "colour": "black",
+  "a": "X52",
+  "b": "LED k",
+  "kind": "jumper wire",
+  "route": 53,
+  "cut": 88,
+  "height": 15
+ }
+]
